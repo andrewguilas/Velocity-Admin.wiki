@@ -1,16 +1,14 @@
-# Name
-
-## Description
+# Description
 Changes the player's name over their head.
 
-## Parameters
+# Parameters
 
 | Name | Type | Default | Description |
 | - | - | - | - |
 | Player | String | | The player you want to change the name of. |
 | ID | Number | "" | The chosen name (no word limit). If blank, the player's name will be set to their default username. (Optional) |
 
-## Responses
+# Responses
 
 | Name | Type | Description | Solution |
 | - | - | - | - |
