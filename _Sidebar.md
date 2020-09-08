@@ -1,5 +1,5 @@
-* Home
-  * Commands
+* [Home](https://github.com/Vex87/Velocity-Admin/wiki)
+  * [Commands](https://github.com/Vex87/Velocity-Admin/wiki/Commands)
     * [Hat](https://github.com/Vex87/Velocity-Admin/wiki/Hat)
     * [RemoveHats](https://github.com/Vex87/Velocity-Admin/wiki/RemoveHats)
     * [Char](https://github.com/Vex87/Velocity-Admin/wiki/Char)
