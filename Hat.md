@@ -1,16 +1,14 @@
-# Hat
-
-## Description
+# Description
 Fun command. Adds an accessory to the player with the given Roblox accessory ID.
 
-## Parameters
+# Parameters
 
 | Name | Type | Default | Description |
 | - | - | - | - |
 | Player | String | | The player you want to give the accessory to |
 | ID | Number | | The Roblox ID of the accessory.  |
 
-## Responses
+# Responses
 
 | Name | Type | Description | Solution |
 | - | - | - | - |
