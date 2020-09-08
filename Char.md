@@ -1,16 +1,14 @@
-# Char
-
-## Description
+# Description
 Changes player's appearance to user's.
 
-## Parameters
+# Parameters
 
 | Name | Type | Default | Description |
 | - | - | - | - |
 | Player | String | | The player which will have their character changed |
 | User | String/Number | | The username or user ID of the user player's character will be turned into |
 
-## Responses
+# Responses
 
 | Name | Type | Description | Solution |
 | - | - | - | - |
