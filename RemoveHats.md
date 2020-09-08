@@ -1,15 +1,13 @@
-# Removehats
-
-## Description
+# Description
 Removes all the accessories on the player.
 
-## Parameters
+# Parameters
 
 | Name | Type | Default | Description |
 | - | - | - | - |
 | Player | String | | The player you want to remove all the accessories of |
 
-## Responses
+# Responses
 
 | Name | Type | Description | Solution |
 | - | - | - | - |
