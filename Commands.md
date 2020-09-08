@@ -1,6 +1,4 @@
-# Commands
-
-## Fun: Commands that provide no competitive advantage.
+# Fun: Commands that provide no competitive advantage.
 
 1. `hat <player> accessoryid>` - Adds an accessory to the player with the given Roblox accessory ID. [*source*](https://github.com/Vex87/Velocity-Admin/wiki/Hat)
 2. `removehats <player>` - Removes all the accessories on the player. [*source*](https://github.com/Vex87/Velocity-Admin/wiki/RemoveHats)
@@ -8,9 +6,9 @@
 4. `name <player> <name>` - Changes the player's name over their head. [*source*](https://github.com/Vex87/Velocity-Admin/wiki/Name)
 5. `unname <player>` - Changes the player's name to their default name. [*source*](https://github.com/Vex87/Velocity-Admin/wiki/Unname)
 
-## Moderation: Commands for moderation and administrative purposes.
+# Moderation: Commands for moderation and administrative purposes.
 
-### Character
+## Character
 
 6. `re <player>` - Respawns the player.
 7. `invis <player>` - Makes the player invisible.
@@ -34,7 +32,7 @@
 25. `kill <player>` - Kills the player.
 26. `damage <player, number>` - Damages the player by an amount.
 
-### Player
+## Player
 
 27. `tp <player1> <player2>` - Teleports player1 to player2.
 28. `kick <player, reason (optional)>` - Kicks the player from the game with a reason.
@@ -47,7 +45,7 @@
 35. `isingroup <player, groupID>` - Checks if the player is in the group.
 36. `rank <player, group ID` - Returns the player's rank & role in a group.
 
-## Administration: Commands for controling the game.
+# Administration: Commands for controling the game.
 
 37. `lock <text (optional)>` - Locks the server preventing incoming people from joining with a reason.
 38. `unlock` - Unlocks the server so incoming people can join.
