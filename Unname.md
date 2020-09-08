@@ -1,15 +1,13 @@
-# Unname
-
-## Description
+# Description
 Changes the player's name to their default name.
 
-## Parameters
+# Parameters
 
 | Name | Type | Default | Description |
 | - | - | - | - |
 | Player | String | | The player you want to reset the name of. |
 
-## Responses
+# Responses
 
 | Name | Type | Description | Solution |
 | - | - | - | - |
