@@ -1,10 +1,10 @@
 # Fun: Commands that provide no competitive advantage.
 
-1. `hat <player> accessoryid>` - Adds an accessory to the player with the given Roblox accessory ID. [*source*](https://github.com/Vex87/Velocity-Admin/wiki/Hat)
-2. `removehats <player>` - Removes all the accessories on the player. [*source*](https://github.com/Vex87/Velocity-Admin/wiki/RemoveHats)
-3. `char <player> <user>` - Changes player's appearance to user's. [*source*](https://github.com/Vex87/Velocity-Admin/wiki/Char)
-4. `name <player> <name>` - Changes the player's name over their head. [*source*](https://github.com/Vex87/Velocity-Admin/wiki/Name)
-5. `unname <player>` - Changes the player's name to their default name. [*source*](https://github.com/Vex87/Velocity-Admin/wiki/Unname)
+1. `hat <player> accessoryid>` - Adds an accessory to the player with the given Roblox accessory ID. [*Page*](https://github.com/Vex87/Velocity-Admin/wiki/Hat)
+2. `removehats <player>` - Removes all the accessories on the player. [*Page*](https://github.com/Vex87/Velocity-Admin/wiki/RemoveHats)
+3. `char <player> <user>` - Changes player's appearance to user's. [*Page*](https://github.com/Vex87/Velocity-Admin/wiki/Char)
+4. `name <player> <name>` - Changes the player's name over their head. [*Page*](https://github.com/Vex87/Velocity-Admin/wiki/Name)
+5. `unname <player>` - Changes the player's name to their default name. [*Page*](https://github.com/Vex87/Velocity-Admin/wiki/Unname)
 
 # Moderation: Commands for moderation and administrative purposes.
 
