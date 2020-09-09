@@ -1,5 +1,7 @@
 # Velocity Admin
 
+[Commands](https://github.com/Vex87/Velocity-Admin/wiki/Commands)
+
 Velocity Admin is an open sourced admin system designed for speed and minimalism. Key features include... 
 - Auto completion 
 - Easy external use. 
@@ -31,7 +33,3 @@ Velocity Admin is an open sourced admin system designed for speed and minimalism
 ### Definitions
 - Player: Someone who is in the server.
 - User: Anyone user on Roblox.
-
-## Commands
-
-[Page](https://github.com/Vex87/Velocity-Admin/wiki/Commands)
