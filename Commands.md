@@ -38,7 +38,7 @@
 28. [**kick**](https://github.com/Vex87/Velocity-Admin/wiki/kick) `<player> <reason (optional)>` - Kicks the player from the game with a reason.
 29. (**ON HOLD**) [**ban**](https://github.com/Vex87/Velocity-Admin/wiki/ban) `<player> <length> <reason (optional)>` - Bans the player from the server for a duration with a reason.
 30. (**ON HOLD**) [**pban**](https://github.com/Vex87/Velocity-Admin/wiki/pban) `<player> <length> <reason (optional)` - Bans a player from all places for a duration. 
-31. [**unban**](https://github.com/Vex87/Velocity-Admin/wiki/unban) `<player>` - Unbans the player from all servers.
+31. [**unban**](https://github.com/Vex87/Velocity-Admin/wiki/unban) `<player>` - Unbans the user from all servers.
 32. [**age**](https://github.com/Vex87/Velocity-Admin/wiki/age) `<player>` - Returns the player's account age.
 33. [**id**](https://github.com/Vex87/Velocity-Admin/wiki/id) `<player>` - Returns the player's user ID.
 34. [**isfriendswith**](https://github.com/Vex87/Velocity-Admin/wiki/isfriendswith) `<player> <user>` - Checks if the player is friends with the user.
