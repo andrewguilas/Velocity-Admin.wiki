@@ -32,32 +32,33 @@
 25. [**kill**](https://github.com/Vex87/Velocity-Admin/wiki/kill) `<player>` - Kills the player. 
 26. [**damage**](https://github.com/Vex87/Velocity-Admin/wiki/damage) `<player, number>` - Damages the player by an amount. 
 
-## Player
+## Player  
 
-1.  [**tp**](https://github.com/Vex87/Velocity-Admin/wiki/tp) `<player1> <player2>` - Teleports player1 to player2.
-2.  [**kick**](https://github.com/Vex87/Velocity-Admin/wiki/kick) `<player, reason (optional)>` - Kicks the player from the game with a reason. [Page](https://github.com/Vex87/Velocity-Admin/wiki/kick)
-3.  [**ban**](https://github.com/Vex87/Velocity-Admin/wiki/ban) `<player> <length> reason (optional)>` - Bans the player from the server for a duration with a reason. [Page](https://github.com/Vex87/Velocity-Admin/wiki/ban)
-4.  [**pban**](https://github.com/Vex87/Velocity-Admin/wiki/pban) `<player> <length> <reason (optional)` - Bans a player from all places for a duration. [Page](https://github.com/Vex87/Velocity-Admin/wiki/pban)
-5.  [**unban**](https://github.com/Vex87/Velocity-Admin/wiki/unban) `<player` - Unbans the player from all servers. [Page](https://github.com/Vex87/Velocity-Admin/wiki/unban
-6.  [**age**](https://github.com/Vex87/Velocity-Admin/wiki/age) `<player` - Returns the player's account age. [Page](https://github.com/Vex87/Velocity-Admin/wiki/age)
-7.  [**id**](https://github.com/Vex87/Velocity-Admin/wiki/id) `<player>` - Returns the player's user ID. [Page](https://github.com/Vex87/Velocity-Admin/wiki/id)
-8.  [**isfriendswith**](https://github.com/Vex87/Velocity-Admin/wiki/isfriendswith) `<player, user>` - Checks if the player is friends with the user. [Page](https://github.com/Vex87/Velocity-Admin/wiki/isfriendswith)
-9.  [**isingroup**](https://github.com/Vex87/Velocity-Admin/wiki/isingroup) `<player, groupID>` - Checks if the player is in the group. [Page](https://github.com/Vex87/Velocity-Admin/wiki/isingroup)
-10. [**rank**](https://github.com/Vex87/Velocity-Admin/wiki/rank) `<player, group ID` - Returns the player's rank & role in a group. [Page](https://github.com/Vex87/Velocity-Admin/wiki/rank)
+27. [**tp**](https://github.com/Vex87/Velocity-Admin/wiki/tp) `<player1> <player2>` - Teleports player1 to player2.
+28. [**kick**](https://github.com/Vex87/Velocity-Admin/wiki/kick) `<player, reason (optional)>` - Kicks the player from the game with a reason. [Page](https://github.com/Vex87/Velocity-Admin/wiki/kick)
+29. [**ban**](https://github.com/Vex87/Velocity-Admin/wiki/ban) `<player> <length> reason (optional)>` - Bans the player from the server for a duration with a reason. [Page](https://github.com/Vex87/Velocity-Admin/wiki/ban)
+30. [**pban**](https://github.com/Vex87/Velocity-Admin/wiki/pban) `<player> <length> <reason (optional)` - Bans a player from all places for a duration. [Page](https://github.com/Vex87/Velocity-Admin/wiki/pban)
+31. [**unban**](https://github.com/Vex87/Velocity-Admin/wiki/unban) `<player` - Unbans the player from all servers. [Page](https://github.com/Vex87/Velocity-Admin/wiki/unban
+32. [**age**](https://github.com/Vex87/Velocity-Admin/wiki/age) `<player` - Returns the player's account age. [Page](https://github.com/Vex87/Velocity-Admin/wiki/age)
+33. [**id**](https://github.com/Vex87/Velocity-Admin/wiki/id) `<player>` - Returns the player's user ID. [Page](https://github.com/Vex87/Velocity-Admin/wiki/id)
+34. [**isfriendswith**](https://github.com/Vex87/Velocity-Admin/wiki/isfriendswith) `<player, user>` - Checks if the player is friends with the user. [Page](https://github.com/Vex87/Velocity-Admin/wiki/isfriendswith)
+35. [**isingroup**](https://github.com/Vex87/Velocity-Admin/wiki/isingroup) `<player, groupID>` - Checks if the player is in the group. [Page](https://github.com/Vex87/Velocity-Admin/wiki/isingroup)
+36. [**rank**](https://github.com/Vex87/Velocity-Admin/wiki/rank) `<player, group ID` - Returns the player's rank & role in a group. [Page](https://github.com/Vex87/Velocity-Admin/wiki/rank)
+
 
 # Administration: Commands for controling the game.
 
-1.  [**lock**](https://github.com/Vex87/Velocity-Admin/wiki/lock) `<text (optional)>` - Locks the server preventing incoming people from joining with a reason.
-2.  [**unlock**](https://github.com/Vex87/Velocity-Admin/wiki/unlock)` - Unlocks the server so incoming people can join.
-3.  [**an**](https://github.com/Vex87/Velocity-Admin/wiki/an) `<text>` - Announces a message to the entire server. 
-4.  [**status**](https://github.com/Vex87/Velocity-Admin/wiki/status) `<text>` - Displays the status to the entire server. Won't be removed unless called.
-5.  [**unstatus**](https://github.com/Vex87/Velocity-Admin/wiki/unstatus)` - Removes the current status. 
-6.  [**shutdown**](https://github.com/Vex87/Velocity-Admin/wiki/shutdown) `<delay>` - Shuts down the server in a duration.
-7.  [**cancelshutdown**](https://github.com/Vex87/Velocity-Admin/wiki/cancelshutdown)` - Cancels the current shut down.
-8.  [**brightness**](https://github.com/Vex87/Velocity-Admin/wiki/brightness) `<number>` - Changes the game's brightness. 
-9.  [**time**](https://github.com/Vex87/Velocity-Admin/wiki/time) `number` - Changes the game's clock time.
-10. [**respawntime**](https://github.com/Vex87/Velocity-Admin/wiki/respawntime) `<duration>` - Changes the default respawn time for all players.
-11. [**defaultjumppower**](https://github.com/Vex87/Velocity-Admin/wiki/defaultjumppower) `<number>` - Changes the default jump power. 
-12. [**defaultspeed**](https://github.com/Vex87/Velocity-Admin/wiki/defaultspeed) `<number>` - Changes the default walk speed. 
-13. [**defaultcharacterloads**](https://github.com/Vex87/Velocity-Admin/wiki/defaultcharacterloads) `<bool>` - If true, characters won't load in. defaultcharacterloads)
-14. [**useemotes**](https://github.com/Vex87/Velocity-Admin/wiki/useemotes) `<bool>` - If true, new players won't be able to use emotes. 
+37. [**lock**](https://github.com/Vex87/Velocity-Admin/wiki/lock) `<text (optional)>` - Locks the server preventing incoming people from joining with a reason.
+38. [**unlock**](https://github.com/Vex87/Velocity-Admin/wiki/unlock)` - Unlocks the server so incoming people can join.
+39. [**an**](https://github.com/Vex87/Velocity-Admin/wiki/an) `<text>` - Announces a message to the entire server. 
+40. [**status**](https://github.com/Vex87/Velocity-Admin/wiki/status) `<text>` - Displays the status to the entire server. Won't be removed unless called.
+41. [**unstatus**](https://github.com/Vex87/Velocity-Admin/wiki/unstatus)` - Removes the current status. 
+42. [**shutdown**](https://github.com/Vex87/Velocity-Admin/wiki/shutdown) `<delay>` - Shuts down the server in a duration.
+43. [**cancelshutdown**](https://github.com/Vex87/Velocity-Admin/wiki/cancelshutdown)` - Cancels the current shut down.
+44. [**brightness**](https://github.com/Vex87/Velocity-Admin/wiki/brightness) `<number>` - Changes the game's brightness. 
+45. [**time**](https://github.com/Vex87/Velocity-Admin/wiki/time) `number` - Changes the game's clock time.
+46. [**respawntime**](https://github.com/Vex87/Velocity-Admin/wiki/respawntime) `<duration>` - Changes the default respawn time for all players.
+47. [**defaultjumppower**](https://github.com/Vex87/Velocity-Admin/wiki/defaultjumppower) `<number>` - Changes the default jump power. 
+48. [**defaultspeed**](https://github.com/Vex87/Velocity-Admin/wiki/defaultspeed) `<number>` - Changes the default walk speed. 
+49. [**defaultcharacterloads**](https://github.com/Vex87/Velocity-Admin/wiki/defaultcharacterloads) `<bool>` - If true, characters won't load in. defaultcharacterloads)
+50. [**useemotes**](https://github.com/Vex87/Velocity-Admin/wiki/useemotes) `<bool>` - If true, new players won't be able to use emotes. 
