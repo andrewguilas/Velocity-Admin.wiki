@@ -1,6 +1,6 @@
 # Fun: Commands that provide no competitive advantage.
 
-1. [**hat**](https://github.com/Vex87/Velocity-Admin/wiki/hat) `<player> accessoryid>` - Adds an accessory to the player with the given Roblox accessory ID.
+1. [**hat**](https://github.com/Vex87/Velocity-Admin/wiki/hat) `<player> <accessoryid>` - Adds an accessory to the player with the given Roblox accessory ID.
 2. [**removehats**](https://github.com/Vex87/Velocity-Admin/wiki/Hat) `<player>` - Removes all the accessories on the player. 
 3. [**char**](https://github.com/Vex87/Velocity-Admin/wiki/char) `<player> <user>` - Changes player's appearance to user's. 
 4. [**name**](https://github.com/Vex87/Velocity-Admin/wiki/name) `<player> <name>` - Changes the player's name over their head.
@@ -21,29 +21,29 @@
 14. [**cleartools**](https://github.com/Vex87/Velocity-Admin/wiki/cleartools) `<player>` - Removes all the tools the player is holding or is in their backpack. 
 15. [**freeze**](https://github.com/Vex87/Velocity-Admin/wiki/freeze) `<player>` - Makes the player immovable. 
 16. [**unfreeze**](https://github.com/Vex87/Velocity-Admin/wiki/unfreeze) `<player>` - Makes the player movable. 
-17. [**speed**](https://github.com/Vex87/Velocity-Admin/wiki/speed) `<player, number>` - Changes the player's walkspeed. 
+17. [**speed**](https://github.com/Vex87/Velocity-Admin/wiki/speed) `<player> <number>` - Changes the player's walkspeed. 
 18. [**jump**](https://github.com/Vex87/Velocity-Admin/wiki/jump) `<player>` - Makes the player jump. 
-19. [**jumppower**](https://github.com/Vex87/Velocity-Admin/wiki/jumppower) `<player, number>` - Changes the player's jump power. 
-20. [**heal**](https://github.com/Vex87/Velocity-Admin/wiki/heal) `<player, number>` - Heals the player's health by an amount. 
+19. [**jumppower**](https://github.com/Vex87/Velocity-Admin/wiki/jumppower) `<player> <number>` - Changes the player's jump power. 
+20. [**heal**](https://github.com/Vex87/Velocity-Admin/wiki/heal) `<player> <number>` - Heals the player's health by an amount. 
 21. [**god**](https://github.com/Vex87/Velocity-Admin/wiki/god) `<player>` - Sets the player's health to infinite. 
 22. [**ungod**](https://github.com/Vex87/Velocity-Admin/wiki/ungod) `<player>` - Sets the player's health to the previous health before being goded. 
-23. [**health**](https://github.com/Vex87/Velocity-Admin/wiki/health) `<player, number>` - Changes the player's health to an amount. 
-24. [**maxhealth**](https://github.com/Vex87/Velocity-Admin/wiki/maxhealth) `<player, number>` - Changes the player's max health to an amount. 
+23. [**health**](https://github.com/Vex87/Velocity-Admin/wiki/health) `<player> <number>` - Changes the player's health to an amount. 
+24. [**maxhealth**](https://github.com/Vex87/Velocity-Admin/wiki/maxhealth) `<player> <number>` - Changes the player's max health to an amount. 
 25. [**kill**](https://github.com/Vex87/Velocity-Admin/wiki/kill) `<player>` - Kills the player. 
-26. [**damage**](https://github.com/Vex87/Velocity-Admin/wiki/damage) `<player, number>` - Damages the player by an amount. 
+26. [**damage**](https://github.com/Vex87/Velocity-Admin/wiki/damage) `<player> <number>` - Damages the player by an amount. 
 
 ## Player  
 
 27. [**tp**](https://github.com/Vex87/Velocity-Admin/wiki/tp) `<player1> <player2>` - Teleports player1 to player2.
-28. [**kick**](https://github.com/Vex87/Velocity-Admin/wiki/kick) `<player, reason (optional)>` - Kicks the player from the game with a reason.
-29. (**ON HOLD**) [**ban**](https://github.com/Vex87/Velocity-Admin/wiki/ban) `<player> <length> reason (optional)>` - Bans the player from the server for a duration with a reason.
+28. [**kick**](https://github.com/Vex87/Velocity-Admin/wiki/kick) `<player> <reason (optional)>` - Kicks the player from the game with a reason.
+29. (**ON HOLD**) [**ban**](https://github.com/Vex87/Velocity-Admin/wiki/ban) `<player> <length> <reason (optional)>` - Bans the player from the server for a duration with a reason.
 30. (**ON HOLD**) [**pban**](https://github.com/Vex87/Velocity-Admin/wiki/pban) `<player> <length> <reason (optional)` - Bans a player from all places for a duration. 
-31. [**unban**](https://github.com/Vex87/Velocity-Admin/wiki/unban) `<player` - Unbans the player from all servers.
-32. [**age**](https://github.com/Vex87/Velocity-Admin/wiki/age) `<player` - Returns the player's account age.
+31. [**unban**](https://github.com/Vex87/Velocity-Admin/wiki/unban) `<player>` - Unbans the player from all servers.
+32. [**age**](https://github.com/Vex87/Velocity-Admin/wiki/age) `<player>` - Returns the player's account age.
 33. [**id**](https://github.com/Vex87/Velocity-Admin/wiki/id) `<player>` - Returns the player's user ID.
-34. [**isfriendswith**](https://github.com/Vex87/Velocity-Admin/wiki/isfriendswith) `<player, user>` - Checks if the player is friends with the user.
-35. [**isingroup**](https://github.com/Vex87/Velocity-Admin/wiki/isingroup) `<player, groupID>` - Checks if the player is in the group.
-36. [**rank**](https://github.com/Vex87/Velocity-Admin/wiki/rank) `<player, group ID` - Returns the player's rank & role in a group.
+34. [**isfriendswith**](https://github.com/Vex87/Velocity-Admin/wiki/isfriendswith) `<player> <user>` - Checks if the player is friends with the user.
+35. [**isingroup**](https://github.com/Vex87/Velocity-Admin/wiki/isingroup) `<player> <groupID>` - Checks if the player is in the group.
+36. [**rank**](https://github.com/Vex87/Velocity-Admin/wiki/rank) `<player> <group ID>` - Returns the player's rank & role in a group.
 
 
 # Administration: Commands for controling the game.
@@ -56,7 +56,7 @@
 42. [**shutdown**](https://github.com/Vex87/Velocity-Admin/wiki/shutdown) `<delay>` - Shuts down the server in a duration.
 43. [**cancelshutdown**](https://github.com/Vex87/Velocity-Admin/wiki/cancelshutdown)` - Cancels the current shut down.
 44. [**brightness**](https://github.com/Vex87/Velocity-Admin/wiki/brightness) `<number>` - Changes the game's brightness. 
-45. [**time**](https://github.com/Vex87/Velocity-Admin/wiki/time) `number` - Changes the game's clock time.
+45. [**time**](https://github.com/Vex87/Velocity-Admin/wiki/time) `<number>` - Changes the game's clock time.
 46. [**respawntime**](https://github.com/Vex87/Velocity-Admin/wiki/respawntime) `<duration>` - Changes the default respawn time for all players.
 47. [**defaultjumppower**](https://github.com/Vex87/Velocity-Admin/wiki/defaultjumppower) `<number>` - Changes the default jump power. 
 48. [**defaultspeed**](https://github.com/Vex87/Velocity-Admin/wiki/defaultspeed) `<number>` - Changes the default walk speed. 
