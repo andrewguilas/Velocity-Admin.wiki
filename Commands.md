@@ -46,7 +46,7 @@
 36. [**rank**](https://github.com/Vex87/Velocity-Admin/wiki/rank) `<player> <group ID>` - Returns the player's rank & role in a group.
 
 
-# Administration: Commands for controling the game.
+# Utility: Commands for controlling the game.
 
 37. [**lock**](https://github.com/Vex87/Velocity-Admin/wiki/lock) `<text (optional)>` - Locks the server preventing incoming people from joining with a reason.
 38. [**unlock**](https://github.com/Vex87/Velocity-Admin/wiki/unlock)` - Unlocks the server so incoming people can join.
