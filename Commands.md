@@ -25,8 +25,8 @@
 18. [**jump**](https://github.com/Vex87/Velocity-Admin/wiki/jump) `<player>` - Makes the player jump. 
 19. [**jumppower**](https://github.com/Vex87/Velocity-Admin/wiki/jumppower) `<player> <number>` - Changes the player's jump power. 
 20. [**heal**](https://github.com/Vex87/Velocity-Admin/wiki/heal) `<player> <number>` - Heals the player's health by an amount. 
-21. [**god**](https://github.com/Vex87/Velocity-Admin/wiki/god) `<player>` - Sets the player's health to infinite. 
-22. [**ungod**](https://github.com/Vex87/Velocity-Admin/wiki/ungod) `<player>` - Sets the player's health to the previous health before being goded. 
+21. (**ON HOLD**) [**god**](https://github.com/Vex87/Velocity-Admin/wiki/god) `<player>` - Sets the player's health to infinite. 
+22. (**ON HOLD**) [**ungod**](https://github.com/Vex87/Velocity-Admin/wiki/ungod) `<player>` - Sets the player's health to the previous health before being goded. 
 23. [**health**](https://github.com/Vex87/Velocity-Admin/wiki/health) `<player> <number>` - Changes the player's health to an amount. 
 24. [**maxhealth**](https://github.com/Vex87/Velocity-Admin/wiki/maxhealth) `<player> <number>` - Changes the player's max health to an amount. 
 25. [**kill**](https://github.com/Vex87/Velocity-Admin/wiki/kill) `<player>` - Kills the player. 
