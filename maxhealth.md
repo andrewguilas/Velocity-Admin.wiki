@@ -1,17 +1,20 @@
 # Description
-Gives the player f3x.
+Changes the player's max health to an amount.
 
 # Parameters
 
 | Name | Type | Default | Description |
 | - | - | - | - |
-| Player | String | | The player who will receive the f3x tool |
+| Player | String/Number | | The player you want to change the max health of (username/user ID) |
+| Amount| Number | | The amount you want to change the player's max health to |
 
 # Responses
 
 | Name | Type | Description | Solution |
 | - | - | - | - |
-|  Player argument Missing | Error  | There is nothing listed for the player argument  | Insert the player's name  | 
+| Player argument Missing | Error | There is nothing listed for the player argument  | Insert the player's name/ID  | 
+| Amount argument Missing | Error | There is nothing listed for the amount argument  | Insert a number  | 
+| `Amount` is not a number | Error | The argument for the "amount" parameter could not be transformed into a number | Insert a valid number |
 | `Player` is not a valid player | Error | Could not locate the specified player | Insert a valid player name |
-| Error giving f3x to `player` | Error | The f3x tool could not be cloned from Roblox and into the player's backpack | Check internet connection and try again |
-| `Player` was given a f3x | Success | A f3x tool was cloned into the player's backpack |
+| `Player`'s character does not exist | Error | The player's character is not found in the game | Wait for the player's character to load in and retry |
+| `Player`'s max health was changed to `Amount` HP | Success | | |
