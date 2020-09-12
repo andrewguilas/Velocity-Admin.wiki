@@ -60,5 +60,5 @@
 46. [**respawntime**](https://github.com/Vex87/Velocity-Admin/wiki/respawntime) `<duration>` - Changes the default respawn time for all players.
 47. [**defaultjumppower**](https://github.com/Vex87/Velocity-Admin/wiki/defaultjumppower) `<number>` - Changes the default jump power. 
 48. [**defaultspeed**](https://github.com/Vex87/Velocity-Admin/wiki/defaultspeed) `<number>` - Changes the default walk speed. 
-49. [**defaultcharacterloads**](https://github.com/Vex87/Velocity-Admin/wiki/defaultcharacterloads) `<bool>` - If true, characters won't load in. defaultcharacterloads)
+49. [**defaultcharacterloads**](https://github.com/Vex87/Velocity-Admin/wiki/defaultcharacterloads) `<bool>` - If true, characters won't load in.
 50. [**useemotes**](https://github.com/Vex87/Velocity-Admin/wiki/useemotes) `<bool>` - If true, new players won't be able to use emotes. 
