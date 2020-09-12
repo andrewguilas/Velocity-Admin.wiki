@@ -5,12 +5,12 @@ Announces a message to the entire server.
 
 | Name | Type | Default | Description |
 | - | - | - | - |
-| Text | String | | The message that will be sent |
+| Text | String | | The message that will be sent (optional) |
 
 # Responses
 
 | Name | Type | Description | Solution |
 | - | - | - | - |
-| Text argument Missing | Error | There is nothing listed for the text argument | Insert in a string | 
-| Could not filter text | Error | A request could not be sent/received to and from Roblox servers to filter the reason | Check network |
-| Announcement made: `text` | Success | All players were notified of the announcement | |
+| Delay must be a number | Error | The delay (optional) must be a number | Insert a valid number |
+| Server shutting down in `delay` seconds | Success | The server will shut down in the duration | |
+| Server shutting down | Success | The server will shut down immediately | |
