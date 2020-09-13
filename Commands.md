@@ -25,8 +25,8 @@
 18. [**jump**](https://github.com/Vex87/Velocity-Admin/wiki/jump) `<player>` - Makes the player jump. 
 19. [**jumppower**](https://github.com/Vex87/Velocity-Admin/wiki/jumppower) `<player> <number>` - Changes the player's jump power. 
 20. [**heal**](https://github.com/Vex87/Velocity-Admin/wiki/heal) `<player> <number>` - Heals the player's health by an amount. 
-21. (**ON HOLD**) [**god**](https://github.com/Vex87/Velocity-Admin/wiki/god) `<player>` - Sets the player's health to infinite. 
-22. (**ON HOLD**) [**ungod**](https://github.com/Vex87/Velocity-Admin/wiki/ungod) `<player>` - Sets the player's health to the previous health before being goded. 
+21. [**god**](https://github.com/Vex87/Velocity-Admin/wiki/god) `<player>` - Sets the player's health to infinite. 
+22. [**ungod**](https://github.com/Vex87/Velocity-Admin/wiki/ungod) `<player>` - Sets the player's health to the previous health before being goded. 
 23. [**health**](https://github.com/Vex87/Velocity-Admin/wiki/health) `<player> <number>` - Changes the player's health to an amount. 
 24. [**maxhealth**](https://github.com/Vex87/Velocity-Admin/wiki/maxhealth) `<player> <number>` - Changes the player's max health to an amount. 
 25. [**kill**](https://github.com/Vex87/Velocity-Admin/wiki/kill) `<player>` - Kills the player. 
@@ -36,8 +36,8 @@
 
 27. [**tp**](https://github.com/Vex87/Velocity-Admin/wiki/tp) `<player1> <player2>` - Teleports player1 to player2.
 28. [**kick**](https://github.com/Vex87/Velocity-Admin/wiki/kick) `<player> <reason (optional)>` - Kicks the player from the game with a reason.
-29. (**ON HOLD**) [**ban**](https://github.com/Vex87/Velocity-Admin/wiki/ban) `<player> <length> <reason (optional)>` - Bans the player from the server for a duration with a reason.
-30. (**ON HOLD**) [**pban**](https://github.com/Vex87/Velocity-Admin/wiki/pban) `<player> <length> <reason (optional)` - Bans a player from all places for a duration. 
+29. [**ban**](https://github.com/Vex87/Velocity-Admin/wiki/ban) `<player> <length> <reason (optional)>` - Bans the player from the server for a duration with a reason.
+30. [**pban**](https://github.com/Vex87/Velocity-Admin/wiki/pban) `<player> <length> <reason (optional)` - Bans a player from all places for a duration. 
 31. [**unban**](https://github.com/Vex87/Velocity-Admin/wiki/unban) `<player>` - Unbans the user from all servers.
 32. [**age**](https://github.com/Vex87/Velocity-Admin/wiki/age) `<player>` - Returns the player's account age.
 33. [**id**](https://github.com/Vex87/Velocity-Admin/wiki/id) `<player>` - Returns the player's user ID.
