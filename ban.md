@@ -17,5 +17,5 @@ Bans the player from the server for a duration with a reason.
 | Length is not a valid length | Error | The argument listed for the length parameter could not be converted into a duration | Insert a valid number followed by a valid suffix |
 | Could not filter reason | Error | The server failed to send or receive a request to filter the reason | Check network and retry |
 | `Player` is not a valid player | Error | Could not locate the specified player | Insert a valid player name | |
-| `Player` was banned (duration: `length`) for `reason` | Success | The player was kicked and received the reason message |
-| `Player` was banned (duration: `length`) | Success | The player was kicked with no reason message |
+| `Player` was banned (duration: `length`) for `reason` | Success | The player was kicked and received the reason message. They cannot join that specific server, but they can join other servers. |
+| `Player` was banned (duration: `length`) | Success | The player was kicked with no reason message. They cannot join that specific server, but they can join other servers. |
